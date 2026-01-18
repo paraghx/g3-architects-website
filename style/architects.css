@@ -9,3 +9,73 @@
   font-variation-settings:
     "GRAD" 0;
 }
+/*--flex---*/
+.display-flex {
+    display: flex;
+}
+
+/* --drak 02 */
+.text-gray{
+    color: #424242;
+}
+/* --drak 03-- */
+.text-light-gray{
+    color:#727272
+}
+.btn-primary {
+    background-color: #FF900E;
+    font-weight: 600px;
+    color: white;
+    padding: 20px 25px;
+    font-size: 1.25rem;
+}
+/* --navbar--- */
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+/* --nav-itams */
+.nav-itams {
+    list-style: none;
+    margin-right: 30px;
+}
+/* --nav-link */
+.nav-link {
+    text-decoration: none;
+    font-weight: 500;
+}
+.bg-color {
+    background-color: rgba(255, 144, 14, 0.1);
+}
+.brand {
+    font-weight: 700;
+    font-size: 3rem;
+}
+
+.navbar, .banner {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.banner-contant {
+    max-width: 850;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+}
+.banner-title{
+    font-weight: 700;
+    font-size: 4rem;
+}
+.banner-img {
+    width: 100%;
+}
+
+/* -3rd part-- */
+.photo-collage {
+    display: grid;
+    
+}
